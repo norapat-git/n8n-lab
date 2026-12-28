@@ -1,1 +1,1 @@
-# n8n-lab-ready
+# n8n-lab
